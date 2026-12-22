@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DDT zona — автомойка на Гагарина, 148Б в Алматы</title>
+<meta name="description" content="Автомойка DDT zona в Бостандыкском районе: проспект Гагарина, 148Б, Алматы. Бесконтактная и ручная мойка, химчистка. Ежедневно 09:00–22:00. Рейтинг 4,7 в 2ГИС, 96 оценок.">
+<meta name="theme-color" content="#FBF6EC">
+<link rel="canonical" href="https://pro100site.github.io/ddt-zona/">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DDT zona">
+<meta property="og:title" content="DDT zona — автомойка на Гагарина, 148Б в Алматы">
+<meta property="og:description" content="Бесконтактная и ручная мойка, химчистка. Проспект Гагарина, 148Б. Ежедневно 09:00–22:00.">
+<meta property="og:url" content="https://pro100site.github.io/ddt-zona/">
+<meta property="og:image" content="https://pro100site.github.io/ddt-zona/img/og-cover.jpg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1080">
+<meta property="og:locale" content="ru_RU">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{--bg:#FBF6EC;--bg2:#F4ECDD;--ink:#1B1A17;--mute:#6E685D;--accent:#E4572E;--accent2:#F2A65A;--pine:#1F4D3E;--panel:#FFFFFF;--line:rgba(27,26,23,.12);--disp:"Oswald",Impact,system-ui,sans-serif;--body:"Inter",system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:66px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.62 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{margin:0;font-family:var(--disp);font-weight:600;line-height:1.05;letter-spacing:.005em}
+p{margin:0}
+blockquote{margin:0}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 18px}
+.hd{position:sticky;top:0;z-index:900;background:rgba(251,246,236,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hd-in{display:flex;align-items:center;gap:8px;height:60px}
+.brand{display:flex;align-items:center;gap:9px;flex:0 1 auto;min-width:0}
+.brand .mk{flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font:600 12px/1 var(--disp);letter-spacing:.02em}
+.brand .nm{font:600 clamp(13.5px,3.7vw,18px)/1 var(--disp);letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}
+.hd-tel{flex:0 0 auto;margin-left:auto;display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 12px;border-radius:999px;border:1.5px solid var(--ink);color:var(--ink);font:600 13px/1 var(--body);white-space:nowrap}
+.hd-tel svg{width:14px;height:14px;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 20px;border-radius:13px;font:600 15px/1.2 var(--body);border:1.5px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease,border-color .18s ease;text-align:center}
+.btn:active{transform:translateY(1px)}
+.btn-p{background:var(--accent);color:#fff}
+.btn-p:hover{background:#CF4A24}
+.btn-g{background:transparent;color:var(--ink);border-color:var(--line2,rgba(27,26,23,.35))}
+.btn-g:hover{border-color:var(--ink)}
+.btn svg{width:17px;height:17px;flex:none}
+/* hero */
+.hero{position:relative;padding:26px 0 34px;overflow:hidden}
+.hero::before{content:"";position:absolute;top:-90px;right:-120px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(228,87,46,.16),transparent 68%);pointer-events:none}
+.hero-in{position:relative;z-index:2;display:grid;gap:26px}
+.tag{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:999px;background:var(--pine);color:#F6EFE1;font:600 10.5px/1.3 var(--body);letter-spacing:.13em;text-transform:uppercase}
+.tag i{width:6px;height:6px;border-radius:50%;background:var(--accent2);flex:none;display:block}
+.hero h1{margin:14px 0 0;font-size:clamp(2.1rem,10.2vw,3.7rem);line-height:1;overflow-wrap:break-word;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.lead{margin:14px 0 0;max-width:32em;font-size:clamp(15px,4.1vw,18px);color:#3B372F}
+.rate{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:14px 0 0;font:600 13.5px/1.3 var(--body);color:var(--mute)}
+.rate b{color:var(--ink);font-weight:700}
+.rate .st{color:var(--accent);letter-spacing:.06em}
+.cta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px 0 0;width:100%;max-width:420px}
+.cta .btn{width:100%}
+.arch{position:relative;margin:0}
+.arch img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:26px 26px 26px 90px;border:1px solid var(--line)}
+.badge{position:absolute;left:12px;bottom:12px;padding:12px 14px;border-radius:16px;background:rgba(255,255,255,.94);box-shadow:0 10px 30px rgba(27,26,23,.16)}
+.badge b{display:block;font:600 21px/1 var(--disp);letter-spacing:.01em}
+.badge small{display:block;margin-top:4px;font:600 10.5px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+/* band */
+.band{background:var(--pine);color:#F6EFE1;padding:24px 0}
+.band-in{display:grid;grid-template-columns:1fr 1fr;gap:16px 12px}
+.band .b-i b{display:block;font:600 clamp(1.5rem,7vw,2.1rem)/1 var(--disp);color:#fff}
+.band .b-i span{display:block;margin-top:5px;font:500 11px/1.3 var(--body);letter-spacing:.1em;text-transform:uppercase;color:rgba(246,239,225,.72)}
+/* sections */
+.sec{padding:44px 0 4px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font:700 10.5px/1 var(--body);letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.eyebrow::before{content:"";width:22px;height:1px;background:var(--accent);display:block}
+.sec-h{margin:12px 0 0;font-size:clamp(1.6rem,6.6vw,2.4rem)}
+.sec-h em{font-style:normal;color:var(--accent)}
+.sub{margin:12px 0 0;color:#4A453B;font-size:15.5px;max-width:38em}
+/* tiles */
+.tiles{display:grid;gap:12px;margin:22px 0 0}
+.t{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:17px 16px}
+.t svg{width:24px;height:24px;color:var(--accent);margin-bottom:10px}
+.t h3{font-size:1.12rem;letter-spacing:.01em}
+.t p{margin:7px 0 0;font-size:14.5px;color:var(--mute)}
+/* shots */
+.shots{display:grid;gap:12px;margin:22px 0 0}
+.shots figure{margin:0;position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+.shots img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.shots figcaption{position:absolute;left:10px;bottom:10px;padding:7px 11px;border-radius:999px;background:rgba(255,255,255,.94);font:600 11.5px/1 var(--body);color:var(--ink)}
+/* hours */
+.hrs-grid{display:grid;gap:20px;margin:20px 0 0}
+.hlist{border-top:1px solid var(--line)}
+.hrow{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.hrow b{font-weight:600}
+.hrow span{color:var(--accent);font-weight:600;white-space:nowrap}
+.facts{display:grid;gap:10px}
+.fact{display:flex;gap:11px;align-items:flex-start;padding:14px 15px;border-radius:16px;background:var(--panel);border:1px solid var(--line)}
+.fact svg{width:18px;height:18px;flex:none;color:var(--accent);margin-top:2px}
+.fact b{display:block;font-weight:600;font-size:14.5px}
+.fact span{display:block;margin-top:2px;font-size:13.5px;color:var(--mute)}
+#map{height:290px;margin:20px 0 0;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--bg2);z-index:1}
+.mapnote{margin:10px 0 0;font-size:12.5px;color:var(--mute)}
+/* reviews */
+.revs{display:grid;gap:12px;margin:20px 0 0}
+.rev{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px 16px 14px}
+.rev p{font-size:15px;color:#332F28}
+.rev .who{margin-top:10px;font-size:12px;color:var(--mute)}
+.rev .who cite{font-style:normal}
+.score{display:flex;align-items:baseline;gap:10px;margin-top:6px}
+.score b{font:600 clamp(2.6rem,12vw,3.3rem)/1 var(--disp);color:var(--accent)}
+.score span{font-size:13.5px;color:var(--mute)}
+.scorecard{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 16px;margin:20px 0 0}
+.scorecard .btn{margin-top:14px;width:100%}
+.stars{color:var(--accent);letter-spacing:.18em;font-size:14px;margin-top:2px}
+/* fin */
+.fin{background:var(--pine);color:#F6EFE1;margin:44px 0 0;padding:52px 0;text-align:center}
+.fin h2{font-size:clamp(1.7rem,7.2vw,2.5rem);max-width:15em;margin:0 auto}
+.fin p{margin:14px auto 0;max-width:30em;color:rgba(246,239,225,.78)}
+.fin .cta{margin:22px auto 0}
+.fin .btn-g{border-color:rgba(246,239,225,.45);color:#F6EFE1}
+.fin .btn-g:hover{border-color:#F6EFE1}
+/* footer */
+.ft{border-top:1px solid var(--line);padding:22px 0 96px;text-align:center;font-size:13px;color:var(--mute)}
+.ft .made{display:inline-block;margin-top:9px;font-weight:700;color:var(--accent);border-bottom:1px solid rgba(228,87,46,.4)}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:950;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:rgba(251,246,236,.96);border-top:1px solid var(--line);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transform:translateY(120%);transition:transform .25s ease}
+.bar.on{transform:none}
+.js .rv{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.js .rv.in{opacity:1;transform:none}
+@media(min-width:560px){
+.tiles{grid-template-columns:1fr 1fr}
+.band-in{grid-template-columns:repeat(3,1fr)}
+}
+@media(min-width:720px){
+.sec{padding:62px 0 6px}
+.hero{padding:40px 0 46px}
+.hero-in{grid-template-columns:1.02fr .98fr;gap:38px;align-items:center}
+.lead{font-size:18px}
+.shots{grid-template-columns:1.05fr .95fr;align-items:start}
+.shots figure:nth-child(2){margin-top:26px}
+.hrs-grid{grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.revs{grid-template-columns:1fr 1fr}
+.fin{padding:68px 0}
+.tiles{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+</head>
+<body>
+<header class="hd">
+ <div class="wrap hd-in">
+  <a class="brand" href="#top" aria-label="DDT zona — на главную"><span class="mk">DZ</span><span class="nm">DDT zona</span></a>
+  <a class="hd-tel" href="tel:+77470434891"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.4-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>+7 747 043 48 91</a>
+ </div>
+</header>
+
+<section class="hero" id="top">
+ <div class="wrap hero-in">
+  <div class="hero-copy">
+   <span class="tag"><i></i>Алматы · Бостандыкский район</span>
+   <h1>DDT zona — <em>мойка на Гагарина</em></h1>
+   <p class="lead">Бесконтактная и ручная мойка, химчистка салона. Проспект Гагарина, 148Б — каждый день с 09:00 до 22:00.</p>
+   <p class="rate"><span class="st">★★★★★</span><b>4,7</b> на 2ГИС · 96 оценок</p>
+   <div class="cta">
+    <a class="btn btn-p" href="tel:+77470434891"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.4-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Позвонить</a>
+    <a class="btn btn-g" href="https://wa.me/77470434891" target="_blank" rel="noopener"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.5-5.8c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5 0a6.5 6.5 0 0 1-1.9-1.2 7.2 7.2 0 0 1-1.3-1.7c-.1-.2 0-.4.1-.5l.4-.5c.1-.1.2-.3.3-.4s0-.3 0-.4-.5-1.3-.7-1.8-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.1 5 5 0 0 0 1.1 2.7 11.4 11.4 0 0 0 4.4 3.9 5 5 0 0 0 2.3.5 2.6 2.6 0 0 0 1.7-.8 2.1 2.1 0 0 0 .4-1.5c-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a>
+   </div>
+  </div>
+  <figure class="arch"><img src="img/hero.jpg" width="864" height="1152" alt="Чистый автомобиль после мойки DDT zona">
+   <div class="badge"><b>09:00 — 22:00</b><small>каждый день</small></div>
+  </figure>
+ </div>
+</section>
+
+<div class="band"><div class="wrap band-in">
+ <div class="b-i"><b>4,7</b><span>рейтинг в 2ГИС</span></div>
+ <div class="b-i"><b>96</b><span>оценок гостей</span></div>
+ <div class="b-i"><b>09:00 — 22:00</b><span>без выходных</span></div>
+</div></div>
+
+<section class="sec" id="services">
+ <div class="wrap">
+  <span class="eyebrow">Услуги</span>
+  <h2 class="sec-h">Что делают в DDT zona</h2>
+  <p class="sub">Мойка на проспекте Гагарина, 148Б. Работаем каждый день, без выходных.</p>
+  <div class="tiles">
+   <article class="t"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.4 6 11a6 6 0 0 1-12 0c0-4.6 6-11 6-11z"/></svg><h3>Бесконтактная мойка</h3><p>Кузов и диски под давлением, без щёток — лак остаётся целым.</p></article>
+   <article class="t"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="7" width="16" height="10" rx="3"/><path d="M8.5 11h.01M12 14h.01M15.5 11h.01"/></svg><h3>Ручная мойка</h3><p>Там, где автоматике не достать, кузов доводят руками.</p></article>
+   <article class="t"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/></svg><h3>Нанокомплекс</h3><p>Гости выбирают его чаще всего: защитный слой на кузове и приятный аромат в салоне.</p></article>
+   <article class="t"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h5a3 3 0 0 1 3 3v5H9a3 3 0 0 1-3-3V4z"/><path d="M4 16h16M8 20h8"/></svg><h3>Химчистка</h3><p>Салон, ковры и обивка — можно совместить с мойкой за один заезд.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="look">
+ <div class="wrap">
+  <div class="shots">
+   <figure><img src="img/wash.jpg" width="1152" height="864" alt="Бокс бесконтактной мойки DDT zona"><figcaption>Бокс бесконтактной мойки</figcaption></figure>
+   <figure><img src="img/interior.jpg" width="1152" height="864" alt="Салон автомобиля после химчистки"><figcaption>Салон после химчистки</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="contacts">
+ <div class="wrap">
+  <span class="eyebrow">График и адрес</span>
+  <h2 class="sec-h">Каждый день <em>09:00 — 22:00</em></h2>
+  <div class="hrs-grid">
+   <ul class="hlist">
+    <li class="hrow"><b>Понедельник — воскресенье</b><span>09:00 — 22:00</span></li>
+    <li class="hrow"><b>Телефон</b><span><a href="tel:+77470434891">+7 747 043 48 91</a></span></li>
+    <li class="hrow"><b>WhatsApp</b><span><a href="https://wa.me/77470434891" target="_blank" rel="noopener">Написать</a></span></li>
+   </ul>
+   <ul class="facts">
+    <li class="fact"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><div><b>Адрес</b><span>Проспект Гагарина, 148Б, 1 этаж</span></div></li>
+    <li class="fact"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><div><b>Ориентир</b><span>Метро Алатау — около 610 метров</span></div></li>
+    <li class="fact"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><div><b>Оплата</b><span>Наличные и банковская карта</span></div></li>
+    <li class="fact"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M8 18v2M16 18v2"/></svg><div><b>Район</b><span>Бостандыкский район, Алматы</span></div></li>
+   </ul>
+  </div>
+  <div id="map"></div>
+  <p class="mapnote">Точка — по координатам карточки 2ГИС: 43.234087, 76.896422.</p>
+ </div>
+</section>
+
+<section class="sec" id="reviews">
+ <div class="wrap">
+  <span class="eyebrow">Отзывы</span>
+  <h2 class="sec-h">4,7 из 5 <em>по 96 оценкам</em></h2>
+  <p class="sub">Рейтинг карточки DDT zona в 2ГИС. Гости хвалят мойку и нанокомплекс, а записаться можно по телефону.</p>
+  <div class="scorecard">
+   <div class="score"><b>4,7</b><span>из 5 в 2ГИС</span></div>
+   <div class="stars">★★★★★</div>
+   <p class="sub" style="margin-top:8px">96 оценок. Фото и все отзывы — в карточке 2ГИС.</p>
+   <a class="btn btn-g" href="https://2gis.kz/almaty/firm/70000001071524006" target="_blank" rel="noopener">Открыть карточку в 2ГИС</a>
+  </div>
+  <div class="revs">
+   <blockquote class="rev"><p>Моют хорошо: беру нанокомплекс — кузов чистый, в салоне приятный аромат.</p><footer class="who"><cite>Гость, Яндекс.Карты</cite></footer></blockquote>
+   <blockquote class="rev"><p>Машину помыли отлично. Записаться можно заранее по телефону.</p><footer class="who"><cite>Гость, Яндекс.Карты</cite></footer></blockquote>
+  </div>
+ </div>
+</section>
+
+<section class="fin">
+ <div class="wrap">
+  <h2>Приезжайте — работаем до десяти вечера</h2>
+  <p>DDT zona на Гагарина, 148Б. Позвоните или напишите в WhatsApp — подскажем, когда лучше подъехать.</p>
+  <div class="cta">
+   <a class="btn btn-p" href="tel:+77470434891">Позвонить</a>
+   <a class="btn btn-g" href="https://wa.me/77470434891" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+ </div>
+</section>
+
+<footer class="ft">
+ <div class="wrap">
+  <p>DDT zona · проспект Гагарина, 148Б · Алматы</p>
+  <a class="made" href="https://fntai.org" target="_blank" rel="noopener">Сайт создан бесплатно · FNT AI</a>
+ </div>
+</footer>
+
+<div class="bar sticky" id="bar">
+ <a class="btn btn-g" href="tel:+77470434891"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.4-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Позвонить</a>
+ <a class="btn btn-p" href="https://wa.me/77470434891" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AutoWash","name":"DDT zona","description":"Автомойка в Бостандыкском районе Алматы: бесконтактная и ручная мойка, химчистка. Ежедневно 09:00–22:00.","url":"https://pro100site.github.io/ddt-zona/","image":"https://pro100site.github.io/ddt-zona/img/og-cover.jpg","telephone":"+77470434891","openingHours":"Mo-Su 09:00-22:00","paymentAccepted":"Наличные, банковская карта","address":{"@type":"PostalAddress","streetAddress":"Проспект Гагарина, 148Б","addressLocality":"Алматы","addressRegion":"Бостандыкский район","postalCode":"050057","addressCountry":"KZ"},"geo":{"@type":"GeoCoordinates","latitude":43.234087,"longitude":76.896422},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.7","ratingCount":"96"}}
+</script>
+<script>document.documentElement.classList.add("js");</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+<script>
+(function(){
+  var bar = document.getElementById("bar");
+  var last = 0;
+  function onScroll(){
+    var y = window.pageYOffset || document.documentElement.scrollTop;
+    if (bar) bar.classList.toggle("on", y > 460 && (y < last || y > 620));
+    last = y;
+  }
+  window.addEventListener("scroll", onScroll, {passive:true});
+  onScroll();
+  var rv = document.querySelectorAll(".rv");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, {rootMargin:"-10% 0px -10% 0px"});
+    rv.forEach(function(el){ io.observe(el); });
+  } else {
+    rv.forEach(function(el){ el.classList.add("in"); });
+  }
+  var mapEl = document.getElementById("map");
+  function initMap(){
+    if (!mapEl || mapEl.dataset.done || !window.L) return;
+    mapEl.dataset.done = "1";
+    var m = L.map(mapEl, {scrollWheelZoom:false}).setView([43.234087, 76.896422], 16);
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 19, attribution: "© OpenStreetMap"
+    }).addTo(m);
+    L.marker([43.234087, 76.896422]).addTo(m).bindPopup("DDT zona<br>проспект Гагарина, 148Б");
+  }
+  if (mapEl) {
+    if ("IntersectionObserver" in window) {
+      var mo = new IntersectionObserver(function(es){
+        if (es[0].isIntersecting) { initMap(); mo.disconnect(); }
+      }, {rootMargin:"200px"});
+      mo.observe(mapEl);
+    } else { initMap(); }
+    window.addEventListener("load", function(){ setTimeout(initMap, 1200); });
+  }
+})();
+</script>
+<style>
+.lng-wrap{display:flex;justify-content:center;flex:1 1 auto;min-width:0;padding:0 8px}
+.lng{display:inline-flex;align-items:center;justify-content:center;gap:4px;padding:4px;
+  background:rgba(10,14,20,.55);border-radius:999px;backdrop-filter:blur(6px);
+  -webkit-backdrop-filter:blur(6px);box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.lng button{display:flex;align-items:center;gap:5px;border:0;cursor:pointer;padding:4px 8px;
+  border-radius:999px;background:transparent;color:#fff;font:600 11px/1 system-ui,sans-serif;
+  letter-spacing:.04em;opacity:.75;transition:background .15s,opacity .15s}
+.lng button.on{background:#fff;color:#0B1220;opacity:1}
+.lng svg{width:16px;height:11px;border-radius:2px;display:block}
+@media(max-width:520px){.lng button{padding:3px 6px;font-size:10px}.lng b{display:none}.lng-wrap{padding:0 4px}}
+</style>
+<script>
+(function(){
+  var DICT = {"DDT zona — автомойка на Гагарина, 148Б в Алматы": "DDT zona — Гагариндегі көлік жуу, 148Б, Алматы", "Алматы · Бостандыкский район": "Алматы · Бостандық ауданы", "мойка на Гагарина": "Гагариндегі көлік жуу", "Бесконтактная и ручная мойка, химчистка салона. Проспект Гагарина, 148Б — каждый день с 09:00 до 22:00.": "Байланыссыз және қолмен жуу, салонды химиялық тазалау. Гагарин даңғылы, 148Б — күн сайын 09:00-ден 22:00-ге дейін.", "на 2ГИС · 96 оценок": "2ГИС-те · 96 баға", "Позвонить": "Қоңырау шалу", "каждый день": "күн сайын", "рейтинг в 2ГИС": "2ГИС-тегі рейтинг", "оценок гостей": "қонақтар бағасы", "без выходных": "демалыссыз", "Услуги": "Қызметтер", "Что делают в DDT zona": "DDT zona не ұсынады", "Мойка на проспекте Гагарина, 148Б. Работаем каждый день, без выходных.": "Гагарин даңғылы, 148Б мекенжайдағы көлік жуу. Күн сайын, демалыссыз жұмыс істейміз.", "Бесконтактная мойка": "Байланыссыз жуу", "Кузов и диски под давлением, без щёток — лак остаётся целым.": "Кузов пен дискілер қысыммен, щёткасыз жуылады — лак бүтін қалады.", "Ручная мойка": "Қолмен жуу", "Там, где автоматике не достать, кузов доводят руками.": "Автоматика жетпейтін жерде кузовты қолмен аяқтайды.", "Нанокомплекс": "Нанокомплекс", "Гости выбирают его чаще всего: защитный слой на кузове и приятный аромат в салоне.": "Қонақтар оны жиі таңдайды: кузовта қорғаныш қабат және салонда жағымды хош иіс.", "Химчистка": "Химиялық тазалау", "Салон, ковры и обивка — можно совместить с мойкой за один заезд.": "Салон, кілемдер мен қаптама — жуумен бір келуде біріктіруге болады.", "Бокс бесконтактной мойки": "Байланыссыз жуу боксы", "Салон после химчистки": "Химиялық тазалаудан кейінгі салон", "График и адрес": "Кесте және мекенжай", "Каждый день": "Күн сайын", "Понедельник — воскресенье": "Дүйсенбі — жексенбі", "Телефон": "Телефон", "Написать": "Жазу", "Адрес": "Мекенжай", "Проспект Гагарина, 148Б, 1 этаж": "Гагарин даңғылы, 148Б, 1 қабат", "Ориентир": "Бағдар", "Метро Алатау — около 610 метров": "Алатау метросы — шамамен 610 метр", "Оплата": "Төлем", "Наличные и банковская карта": "Қолма-қол ақша және банк картасы", "Район": "Аудан", "Бостандыкский район, Алматы": "Бостандық ауданы, Алматы", "Точка — по координатам карточки 2ГИС: 43.234087, 76.896422.": "Нүкте — 2ГИС карточкасының координаттары бойынша: 43.234087, 76.896422.", "Отзывы": "Пікірлер", "4,7 из 5": "5 балдан 4,7", "по 96 оценкам": "96 баға бойынша", "Рейтинг карточки DDT zona в 2ГИС. Гости хвалят мойку и нанокомплекс, а записаться можно по телефону.": "DDT zona карточкасының 2ГИС-тегі рейтингі. Қонақтар жууды және нанокомплексті мақтайды, ал телефон арқылы жазылуға болады.", "из 5 в 2ГИС": "2ГИС-те 5 балдан", "96 оценок. Фото и все отзывы — в карточке 2ГИС.": "96 баға. Фотолар мен барлық пікірлер 2ГИС карточкасында.", "Открыть карточку в 2ГИС": "2ГИС-те карточканы ашу", "Моют хорошо: беру нанокомплекс — кузов чистый, в салоне приятный аромат.": "Жақсы жуады: нанокомплекс аламын — кузов таза, салонда жағымды хош иіс.", "Гость, Яндекс.Карты": "Қонақ, Яндекс.Карталар", "Машину помыли отлично. Записаться можно заранее по телефону.": "Көлікті тамаша жуды. Телефон арқылы алдын ала жазылуға болады.", "Приезжайте — работаем до десяти вечера": "Келіңіз — кешкі сағат онға дейін жұмыс істейміз", "DDT zona на Гагарина, 148Б. Позвоните или напишите в WhatsApp — подскажем, когда лучше подъехать.": "DDT zona — Гагарин, 148Б. Қоңырау шалыңыз немесе WhatsApp-қа жазыңыз — қашан келген дұрыс екенін айтамыз.", "DDT zona · проспект Гагарина, 148Б · Алматы": "DDT zona · Гагарин даңғылы, 148Б · Алматы", "Сайт создан бесплатно · FNT AI": "Сайт тегін жасалды · FNT AI", "Чистый автомобиль после мойки DDT zona": "DDT zona жуынысынан кейінгі таза автомобиль", "Бокс бесконтактной мойки DDT zona": "DDT zona байланыссыз жуу боксы", "Салон автомобиля после химчистки": "Химиялық тазалаудан кейінгі автомобиль салоны", "DDT zona — на главную": "DDT zona — басты бетке"};
+  var DEFAULT = 'kk';
+  var KEY = 'prosite_lang';
+  var root = document.documentElement;
+  var TITLE0 = document.title;
+
+  function walk(node, cb){
+    if (node.nodeType === 3) { cb(node); return; }
+    if (node.nodeType !== 1) return;
+    if (node.tagName === 'SCRIPT' || node.tagName === 'STYLE' || node.tagName === 'TEXTAREA') return;
+    if (node.classList && node.classList.contains('lng')) return;
+    for (var i = 0; i < node.childNodes.length; i++) walk(node.childNodes[i], cb);
+  }
+  function swapAttr(el, name){
+    var v = el.getAttribute(name);
+    if (!v) return;
+    if (el.getAttribute('data-orig-' + name) === null) el.setAttribute('data-orig-' + name, v);
+    var key = v.trim();
+    if (DICT[key]) el.setAttribute(name, v.replace(key, DICT[key]));
+    else {
+      var orig = el.getAttribute('data-orig-' + name);
+      if (orig) el.setAttribute(name, orig);
+    }
+  }
+  function translate(){
+    walk(document.body, function (t) {
+      var v = t.nodeValue;
+      if (!v || !v.trim()) return;
+      if (t.__ru === undefined) t.__ru = v;
+      var key = v.trim();
+      if (DICT[key]) {
+        var pre = v.slice(0, v.indexOf(key));
+        var post = v.slice(v.indexOf(key) + key.length);
+        t.nodeValue = pre + DICT[key] + post;
+      } else {
+        t.nodeValue = t.__ru;
+      }
+    });
+    ['alt','aria-label','title','placeholder'].forEach(function (a) {
+      document.querySelectorAll('[' + a + ']').forEach(function (el) { swapAttr(el, a); });
+    });
+    document.title = DICT[document.title.trim()] || TITLE0;
+  }
+  function setLang(lang){
+    var kk = lang === 'kk';
+    if (kk) translate();
+    else walk(document.body, function (t) { if (t.__ru !== undefined) t.nodeValue = t.__ru; });
+    if (!kk) {
+      document.title = TITLE0;
+      ['alt','aria-label','title','placeholder'].forEach(function (a) {
+        document.querySelectorAll('[' + a + ']').forEach(function (el) {
+          var o = el.getAttribute('data-orig-' + a);
+          if (o) el.setAttribute(a, o);
+        });
+      });
+    }
+    root.setAttribute('lang', kk ? 'kk' : 'ru');
+    document.querySelectorAll('.lng button').forEach(function (b) {
+      b.classList.toggle('on', b.getAttribute('data-lang') === lang);
+    });
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+  }
+
+  var sw = document.createElement('div');
+  sw.className = 'lng';
+  sw.setAttribute('role', 'group');
+  sw.setAttribute('aria-label', 'Тіл / Язык');
+  sw.innerHTML = '<button type="button" data-lang="kk">' + "<svg viewBox=\"0 0 16 11\" width=\"16\" height=\"11\" aria-hidden=\"true\"><rect width=\"16\" height=\"11\" fill=\"#00AFCA\"/><circle cx=\"8\" cy=\"5.5\" r=\"2.2\" fill=\"#FEC50C\"/><circle cx=\"8\" cy=\"5.5\" r=\"1\" fill=\"#00AFCA\"/><path d=\"M2.4 5.5c1.2-1.1 2.4-1.1 3.6 0-1.2 1.1-2.4 1.1-3.6 0z\" fill=\"#FEC50C\"/><path d=\"M10 5.5c1.2-1.1 2.4-1.1 3.6 0-1.2 1.1-2.4 1.1-3.6 0z\" fill=\"#FEC50C\"/></svg>" + '<b>KZ</b></button>' +
+                 '<button type="button" data-lang="ru">' + "<svg viewBox=\"0 0 16 11\" width=\"16\" height=\"11\" aria-hidden=\"true\"><rect width=\"16\" height=\"3.67\" fill=\"#fff\"/><rect y=\"3.67\" width=\"16\" height=\"3.67\" fill=\"#0039A6\"/><rect y=\"7.34\" width=\"16\" height=\"3.66\" fill=\"#D52B1E\"/></svg>" + '<b>RU</b></button>';
+  var bar = document.createElement('div');
+  bar.className = 'lng-wrap';
+  bar.appendChild(sw);
+  var hdBox = document.querySelector('header .hd-in') || document.querySelector('header .wrap') || document.querySelector('header');
+  if (hdBox) {
+    var tel = hdBox.querySelector('a[href^="tel:"], .hd-tel, .tel');
+    if (tel && tel.parentNode === hdBox) hdBox.insertBefore(bar, tel);
+    else hdBox.appendChild(bar);
+  } else {
+    document.body.insertBefore(bar, document.body.firstChild);
+  }
+  sw.addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    setLang(b.getAttribute('data-lang'));
+  });
+
+  var lang = DEFAULT;
+  try { lang = localStorage.getItem(KEY) || DEFAULT; } catch (e) {}
+  setLang(lang);
+})();
+</script>
+</body>
+</html>
